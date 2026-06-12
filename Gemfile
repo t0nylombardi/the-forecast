@@ -23,7 +23,7 @@ group :development do
   gem "rubocop-thread_safety"
   gem "ruby_audit"
   gem "ruby-lsp-rspec"
-  gem "standard", "~> 1.54"
+  gem "standard", "~> 1.55"
   gem "standard-rails"
 end
 group :development, :test do
